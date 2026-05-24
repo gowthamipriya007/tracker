@@ -28,3 +28,5 @@ def save_expenses(expenses: list[dict]) -> None:
 
     with open(DATA_FILE, "w", encoding="utf-8") as f:
         json.dump(expenses, f, indent=2)
+
+        
