@@ -1,0 +1,1 @@
+print("Hi, welcome to the Expense Tracker! Let's get started with tracking your expenses.")
